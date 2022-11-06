@@ -1,9 +1,9 @@
 Welcome to the Java-Basics-CO452 wiki!
-# CW1 Assessment: Testing by Student Name
+# CW1 Assessment: Testing by Daniel Mahoney
 
 ## Introduction
 
-For this assignment we were tasked with creating a program that would emulate/ function as a music app. I did this using visual studio code
+For this assignment we were tasked with creating a program that would emulate/ function as a music app. I did this using visual studio code.
 
 ## Song List App
  
@@ -17,7 +17,7 @@ This music app has the following features:
 4. You can also print a list of songs that have over a certain amount of times played.
 
 ## Testing
-Insert sufficient screen shots to illustrate that all the features work.
+Here are my testing screenshots.
 
 ### Main Menu
 ![Main Menu Screenshot](https://github.com/DanielMahoney23/Java-Basics-CO452/blob/main/images/image_2022-11-05_213309130.png)
@@ -65,12 +65,12 @@ a value that is not a valid integer.
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Print All | choice=3 | all Songs Printed | all songs printed  | ok |
-| Print Top Songs | plays = 10,000,000 | 9 Songs Printed | 9  |   |
+| Print Top Songs | plays = 10,000,000 | 9 Songs Printed | 9  | ok  |
 | Print Top Songs | plays = 0 | 10 Songs Printed |  10 songs printed | ok  |
 | Print Top Songs | plays = 50,000,000 | 6 Songs Printed | 6 songs printed  | ok  |
 
 ## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
+Here are 5 aspects of the code that I would improve extend or limiting.
 
 1. An improvement would be to create a way for the songs to be identified by ID within the app.
 2. An improvement would be to have a top 5 list for songs.
