@@ -2,37 +2,37 @@ Welcome to the Java-Basics-CO452 wiki!
 # CW1 Assessment: Testing by Student Name
 
 ## Introduction
-This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
-Please make sure it has your name at the top, and alter any of the content below.
-Please remember if you do not show evidence of testing in this page then you will not get marks for any code that has not been tested.
+
+For this assignment we were tasked with creating a program that would emulate/ function as a music app. I did this using visual studio code
 
 ## Song List App
-This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
+ 
+This app should be created with the ability to store a list of songs and categorized each song by its name, author/ artist and times played.
   
 ## Main Features
-The application has the following features:
-1. Add a new song to the list of songs
-2. Remove a new song from the list of songs
-3. Print a list of all the songs stored
-4. Print a list of songs over a given number of plays
+This music app has the following features:
+1. You can add a new song to the song list.
+2. You can remove songs from the list of songs.
+3. You can view a list of all the songs stored.
+4. You can also print a list of songs that have over a certain amount of times played.
 
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+![Main Menu Screenshot](https://github.com/DanielMahoney23/Java-Basics-CO452/blob/main/images/image_2022-11-05_213309130.png)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![Print All Songs Screenshot](https://github.com/DanielMahoney23/Java-Basics-CO452/blob/main/images/image_2022-11-05_213457397.png)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![Add Song Screenshot](https://github.com/DanielMahoney23/Java-Basics-CO452/blob/main/images/image_2022-11-05_214215747.png)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![Delete Song Screenshot](https://github.com/DanielMahoney23/Java-Basics-CO452/blob/main/images/image_2022-11-05_214633644.png)
 
 ### Print Top Songs
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![Print Top Songs Screenshot](https://github.com/DanielMahoney23/Java-Basics-CO452/blob/main/images/image_2022-11-05_214809010.png)
 
 ### Black Box Tests on Menu Choice
 
@@ -41,39 +41,39 @@ a value that is not a valid integer.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
-| Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
+| Menu Choice | choice = 1. Add song | Add Song Called | Add Song called | works |
+| Menu Choice | choice = 2. Delete song | Delete Song Called | Delete Song called | works |
+| Menu Choice | choice = 3. Print song | Print Song Called | Print All called | works |
+| Menu Choice | choice = 4. print top songs | Print top songs Called | Print Pops called | works |
+| Menu Choice | choice = 5 | Quit App | Quit App | works |
+| Menu Choice | choice = 0 | Error Message | Void | Shows Menu |
+| Menu Choice | choice = 6 | Error Message | Void | Shows Menu |
+| Menu Choice | choice = "one" | Error Message | Void | Shows Menu |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | songname="title"<br/>artist="artist"<br/>played=100000 | Song added | ok |  
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | id = 3 | Song 3 removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Delete Song | song = confirmdelete | Song with song title removed | song removed | ok |
+| Delete Song | song = 402 | no song is removed | void | ok |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print All | choice=3 | all Songs Printed | all songs printed  | ok |
+| Print Top Songs | plays = 10,000,000 | 9 Songs Printed | 9  |   |
+| Print Top Songs | plays = 0 | 10 Songs Printed |  10 songs printed | ok  |
+| Print Top Songs | plays = 50,000,000 | 6 Songs Printed | 6 songs printed  | ok  |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. An improvement would be to create a way for the songs to be identified by ID within the app.
+2. An improvement would be to have a top 5 list for songs.
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
