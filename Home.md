@@ -74,6 +74,6 @@ The student should add five limitations or useful extensions that could be added
 
 1. An improvement would be to create a way for the songs to be identified by ID within the app.
 2. An improvement would be to have a top 5 list for songs.
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. An extension would be to add a add a yes or no question to whether you want to delete the song.
+4. A limitation is that the app doesn't save songs that were deleted into a history so that you can add it back easily or go through songs you previously deleted.
+5. Another improvement would be adding an array for songs deleted so that you don't have to redo the song in your code. 
