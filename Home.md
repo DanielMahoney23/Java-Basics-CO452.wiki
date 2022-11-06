@@ -53,7 +53,7 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | songname="title"<br/>artist="artist"<br/>played=100000 | Song added | ok |  
+| Add Song | songname="title"<br/>artist="artist"<br/>played=100000 | Song added | Song added | ok |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
